@@ -7,6 +7,7 @@
     "dev:postmessage": "pnpm --filter post-message-app dev",
     "dev:sharedworker": "pnpm --filter shared-worker-app dev",
     "dev:localstorage": "pnpm --filter local-storage-app dev",
+    "dev:native": "pnpm --filter native-dnd-app dev",
     "dev": "pnpm -r --parallel dev",
     "build": "pnpm -r build",
     "typecheck": "pnpm -r typecheck"
