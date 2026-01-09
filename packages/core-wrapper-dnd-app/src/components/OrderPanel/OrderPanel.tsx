@@ -15,6 +15,7 @@ export const OrderPanel = observer(function OrderPanel() {
       {/* Drop Zone */}
       <div
         {...model.drop.props}
+        {...model.createDragModel}
         style={{
           padding: 16,
           marginBottom: 16,

@@ -1,3 +1,4 @@
+// TODO: drag and drop 핸들러를 한 컴포넌트에 모두 모아놓았을때 체크해보기
 /**
  * DnD Core - 순수 함수 (상태 없음)
  *
@@ -31,7 +32,7 @@ export function detectDropSource(): DropSource {
  */
 export function createDragSource<T extends DragType>(
   type: T,
-  getData: () => DropEventOf<T>['data'],
+  getData: () => DropEventOf<T>['data'], // TODO: transfer setup 느낌
   options?: {
     disabled?: boolean
     onStart?: () => void
@@ -56,6 +57,7 @@ export function createDragSource<T extends DragType>(
     },
   }
 }
+
 
 /**
  * ag-grid 등 외부 라이브러리용 헬퍼

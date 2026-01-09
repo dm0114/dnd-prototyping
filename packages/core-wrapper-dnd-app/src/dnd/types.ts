@@ -37,6 +37,7 @@ export interface EmailItem {
 export type DropEvent =
   | { type: typeof DragTypes.FILE; data: { file: FileItem } }
   | { type: typeof DragTypes.EMAIL; data: { emails: EmailItem[] } }
+  | { type: typeof DragTypes.ORDER; data: { emails: ORDERItem[] } }
 
 /**
  * 특정 타입의 DropEvent 추출
